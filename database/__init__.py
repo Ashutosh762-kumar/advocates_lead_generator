@@ -1,0 +1,1 @@
+"""SQLite persistence and Pydantic schemas for leads and scraping sessions."""
